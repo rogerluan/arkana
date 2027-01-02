@@ -97,7 +97,7 @@ RSpec.describe SwiftCodeGenerator do
       end
 
       it "contains '.testTarget(' in Package.swift" do
-        expect(File.read(path(swift_package_dir, "Package.swift"))).to match(/\.testTarget\(/)
+        expect(File.read(path(swift_package_dir, "Package.swift"))).to include(".testTarget(")
       end
     end
 
@@ -113,7 +113,7 @@ RSpec.describe SwiftCodeGenerator do
       end
 
       it "does not contain '.testTarget(' in Package.swift" do
-        expect(File.read(path(swift_package_dir, "Package.swift"))).not_to match(/\.testTarget\(/)
+        expect(File.read(path(swift_package_dir, "Package.swift"))).not_to include(".testTarget(")
       end
     end
   end

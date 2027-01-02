@@ -2,71 +2,70 @@ PATH
   remote: .
   specs:
     arkana (2.1.1)
-      dotenv (~> 2.7)
+      dotenv (~> 3.2)
+      logger (~> 1.7)
       rainbow (~> 3.1.1)
-      yaml (~> 0.2)
+      yaml (~> 0.4)
 
 GEM
   remote: https://rubygems.org/
   specs:
     ast (2.4.3)
-    diff-lcs (1.6.1)
-    docile (1.4.1)
-    dotenv (2.8.1)
-    json (2.11.3)
-    language_server-protocol (3.17.0.4)
+    diff-lcs (1.6.2)
+    dotenv (3.2.0)
+    json (3.3.2)
+    language_server-protocol (3.17.0.6)
     lint_roller (1.1.0)
-    parallel (1.27.0)
-    parser (3.3.8.0)
+    logger (1.7.0)
+    parallel (2.4.0)
+    parser (3.3.14.0)
       ast (~> 2.4.1)
       racc
     pastel (0.8.0)
       tty-color (~> 0.5)
-    prism (1.4.0)
+    prism (2.3.0)
     racc (1.8.1)
     rainbow (3.1.1)
-    rake (13.2.1)
-    regexp_parser (2.10.0)
-    rspec (3.13.0)
+    rake (13.4.2)
+    regexp_parser (2.14.2)
+    rspec (3.13.2)
       rspec-core (~> 3.13.0)
       rspec-expectations (~> 3.13.0)
       rspec-mocks (~> 3.13.0)
-    rspec-core (3.13.3)
+    rspec-core (3.13.8)
       rspec-support (~> 3.13.0)
-    rspec-expectations (3.13.4)
+    rspec-expectations (3.13.7)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-mocks (3.13.3)
+    rspec-mocks (3.13.10)
       diff-lcs (>= 1.2.0, < 2.0)
       rspec-support (~> 3.13.0)
-    rspec-support (3.13.3)
-    rubocop (1.75.5)
-      json (~> 2.3)
+    rspec-support (3.13.9)
+    rubocop (1.93.0)
+      json (>= 2.3)
       language_server-protocol (~> 3.17.0.2)
       lint_roller (~> 1.1.0)
-      parallel (~> 1.10)
+      parallel (>= 1.10)
       parser (>= 3.3.0.2)
       rainbow (>= 2.2.2, < 4.0)
-      regexp_parser (>= 2.9.3, < 3.0)
-      rubocop-ast (>= 1.44.0, < 2.0)
+      regexp_parser (>= 2.11.3, < 3.0)
+      rubocop-ast (>= 1.54.0, < 2.0)
       ruby-progressbar (~> 1.7)
       unicode-display_width (>= 2.4.0, < 4.0)
-    rubocop-ast (1.44.1)
+    rubocop-ast (1.54.0)
+      ast (~> 2.4)
       parser (>= 3.3.7.2)
-      prism (~> 1.4)
+      prism (>= 1.7)
+      racc
     rubocop-rake (0.7.1)
       lint_roller (~> 1.1)
       rubocop (>= 1.72.1)
-    rubocop-rspec (3.6.0)
+    rubocop-rspec (3.12.0)
       lint_roller (~> 1.1)
-      rubocop (~> 1.72, >= 1.72.1)
+      rubocop (~> 1.92)
     ruby-progressbar (1.13.0)
-    simplecov (0.22.0)
-      docile (~> 1.1)
-      simplecov-html (~> 0.11)
-      simplecov_json_formatter (~> 0.1)
-    simplecov-html (0.13.1)
-    simplecov_json_formatter (0.1.4)
+    simplecov (1.4.0)
+      prism (>= 1.5, < 3)
     tty-color (0.6.0)
     tty-cursor (0.7.1)
     tty-prompt (0.23.1)
@@ -77,22 +76,18 @@ GEM
       tty-screen (~> 0.8)
       wisper (~> 2.0)
     tty-screen (0.8.2)
-    unicode-display_width (3.1.4)
-      unicode-emoji (~> 4.0, >= 4.0.4)
-    unicode-emoji (4.0.4)
+    unicode-display_width (3.3.0)
+      unicode-emoji (~> 4.3)
+    unicode-emoji (4.3.0)
     wisper (2.0.1)
     yaml (0.4.0)
 
 PLATFORMS
-  arm64-darwin-23
-  arm64-darwin-24
   ruby
-  x86_64-darwin-19
-  x86_64-linux
 
 DEPENDENCIES
   arkana!
-  bundler (< 2.5)
+  bundler
   rake
   rspec
   rubocop
@@ -102,4 +97,4 @@ DEPENDENCIES
   tty-prompt
 
 BUNDLED WITH
-   2.3.27
+  4.1.4

@@ -6,11 +6,11 @@
   <a href="https://github.com/rogerluan/arkana/releases">
     <img alt="Latest Release" src="https://img.shields.io/github/v/release/rogerluan/arkana?sort=semver">
   </a>
-  <a href="https://codeclimate.com/github/rogerluan/arkana/maintainability">
-    <img src="https://api.codeclimate.com/v1/badges/2348095bbc0a13342185/maintainability" />
+  <a href="https://qlty.sh/gh/rogerluan/projects/arkana">
+    <img src="https://qlty.sh/gh/rogerluan/projects/arkana/maintainability.svg" alt="Maintainability" />
   </a>
-  <a href="https://codeclimate.com/github/rogerluan/arkana/test_coverage">
-    <img src="https://api.codeclimate.com/v1/badges/2348095bbc0a13342185/test_coverage" />
+  <a href="https://qlty.sh/gh/rogerluan/projects/arkana">
+    <img src="https://qlty.sh/gh/rogerluan/projects/arkana/coverage.svg" alt="Code Coverage" />
   </a>
   <a href="https://github.com/rogerluan/arkana/actions/workflows/run-tests.yml">
     <img alt="Tests & Linter" src="https://github.com/rogerluan/arkana/actions/workflows/run-tests.yml/badge.svg">

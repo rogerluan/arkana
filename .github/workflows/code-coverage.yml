@@ -3,17 +3,23 @@ on:
   push:
     branches:
       - main
+  pull_request:
+permissions:
+  contents: read
+  id-token: write # Lets Qlty authenticate the coverage upload via OIDC, so no token is needed.
 jobs:
   test:
-    env:
-      CC_TEST_REPORTER_ID: ${{ secrets.CC_TEST_REPORTER_ID }}
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
     - uses: ruby/setup-ruby@v1
       with:
         bundler-cache: true # runs 'bundle install' and caches installed gems automatically
-    - uses: paambaati/codeclimate-action@v9
+    - name: Generate code coverage
+      run: bundle exec rake spec
+    - uses: qltysh/qlty-action/coverage@v2
+      # Pull requests from forks can't request an OIDC token.
+      if: github.event_name == 'push' || github.event.pull_request.head.repo.full_name == github.repository
       with:
-        coverageCommand: bundle exec rake
-        debug: true
+        oidc: true
+        files: coverage/.resultset.json

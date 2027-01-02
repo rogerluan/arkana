@@ -46,9 +46,8 @@ class TemplateArguments
   end
 
   # Expose private `binding` method.
-  # rubocop:disable Naming/AccessorMethodName
+  # rubocop:disable-next Naming/AccessorMethodName
   def get_binding
     binding
   end
-  # rubocop:enable Naming/AccessorMethodName
 end
