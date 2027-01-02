@@ -46,7 +46,7 @@ class Config
   # @returns [string]
   attr_accessor :current_lang
 
-  # rubocop:disable Metrics/PerceivedComplexity, Metrics/CyclomaticComplexity
+  # rubocop:disable-next Metrics/PerceivedComplexity, Metrics/CyclomaticComplexity
   def initialize(yaml)
     @environments = (yaml["environments"] || []).map(&:capitalize_first_letter)
     @environment_secrets = yaml["environment_secrets"] || []
@@ -73,7 +73,6 @@ class Config
     @should_infer_types = yaml["should_infer_types"]
     @should_infer_types = true if @should_infer_types.nil?
   end
-  # rubocop:enable Metrics/PerceivedComplexity, Metrics/CyclomaticComplexity
 
   # TODO: Consider renaming this and environment_secrets, cuz they're confusing.
   def environment_keys

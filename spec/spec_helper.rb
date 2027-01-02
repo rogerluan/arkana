@@ -2,8 +2,10 @@
 
 ####################################################################
 # Must be written here, this particular order and place ############
-require "simplecov" ################################################
-SimpleCov.start ####################################################
+if RUBY_VERSION >= "3.4" # Minimum version supported by simplecov #
+  require "simplecov" ##############################################
+  SimpleCov.start ##################################################
+end
 ####################################################################
 
 require "arkana"

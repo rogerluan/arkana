@@ -1,6 +1,6 @@
 inherit_from: .rubocop_todo.yml
 
-# Last reviewed on Aug 31st 2023, using RuboCop v1.56.1
+# Last reviewed on Jan 2nd 2027, using RuboCop v1.93.0
 
 plugins:
   - rubocop-rake
@@ -8,7 +8,7 @@ plugins:
 
 AllCops:
   NewCops: enable
-  TargetRubyVersion: 2.7
+  TargetRubyVersion: 3.3
 
 Style/FrozenStringLiteralComment:
   Enabled: true
